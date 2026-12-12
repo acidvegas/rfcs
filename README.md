@@ -2,7 +2,7 @@
 
 Automatically synchronized mirror of IETF RFCs. This repository is updated daily at midnight UTC.
 
-Last updated: 2026-12-11 12:51:03 UTC
+Last updated: 2026-12-12 12:59:26 UTC
 
 ## Recently Published RFCs
 
